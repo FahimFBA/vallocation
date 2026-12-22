@@ -73,6 +73,14 @@ const config = {
     ({
       // Replace with your project's social card
       image: 'img/vallocation_banner.png',
+      announcementBar: {
+        id: 'project_archived',
+        content:
+          'This project is archived and no longer maintained. The documentation remains available for reference.',
+        backgroundColor: '#fff3cd',
+        textColor: '#664d03',
+        isCloseable: false,
+      },
       navbar: {
         title: 'Vallocation',
         logo: {

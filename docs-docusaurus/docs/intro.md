@@ -4,6 +4,12 @@ sidebar_position: 1
 
 # Vehicle Allocation (Vallocation)
 
+:::warning[This project is archived]
+
+This project was archived in December 2026 and is no longer maintained. The code and documentation remain available for reference, but there will be no new features, bug fixes, or security updates. If you reuse this code, review and update its dependencies first.
+
+:::
+
 
 A fast and efficient **Vehicle Allocation System** built using **FastAPI** and **MongoDB**, designed to allow employees to allocate vehicles for specific dates, manage allocation statuses, and handle driver assignments. The system ensures that a vehicle is not double-booked and enforces date restrictions to prevent allocation modifications after the allocation date.
 
@@ -268,5 +274,5 @@ Each allocation is stored in MongoDB in the following format:
 - **Fahim** - Developer, Architect
 - **[Contributors](https://github.com/FahimFBA/vallocation/contributors)**
 
-Feel free to open [issues](https://github.com/FahimFBA/vallocation/issues) or submit [pull requests](https://github.com/FahimFBA/vallocation/pulls) to help improve this project!
+This project is archived, so new issues and pull requests are no longer accepted. You are welcome to fork the repository under the terms of its [license](https://github.com/FahimFBA/vallocation/blob/main/LICENSE).
 
